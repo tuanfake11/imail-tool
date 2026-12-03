@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Imail Tool</string>
+    <string name="no_mailbox">Chua co hop thu</string>
+    <string name="hint_user">ten hop thu</string>
+    <string name="create">Tao</string>
+    <string name="random">Random</string>
+    <string name="refresh">Lam moi</string>
+    <string name="wait_new">Cho mail moi</string>
+    <string name="otp_none">OTP: --</string>
+    <string name="ready">San sang</string>
+</resources>

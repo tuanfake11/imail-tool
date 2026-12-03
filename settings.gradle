@@ -1,0 +1,17 @@
+// Build qua GitHub Actions (khong build tren dien thoai)
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.name = "ImailTool"
+include ':app'
